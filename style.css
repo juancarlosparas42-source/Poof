@@ -1,0 +1,230 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+    
+}
+
+body {
+    color: #fff;
+    background-color: #e9ff99;
+  background-image: rgb(2,8,36);
+  background:linear-gradient(98deg,rgba(2,8,36,1)0%,rgba(9,9,121,1)35%,rgba(0,212,255,1)100%);
+  ;
+  min-height:100vh;
+  
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+}
+.glass-container {
+    display: block;
+    max-width: 72vw;
+    margin-top: 10vh;
+    margin-bottom: 38px;
+    background:rgba(0,0,0,0.56);
+    padding: 50px;
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter: blur(11.6px);
+    -webkit-backdrop-filter: blur(11.6px );
+}
+
+.logo {
+    display: inline-block;
+    font-size: 50px;
+    font-weight: 600;
+    margin-top: -10px;
+}
+
+ul.nav-links {
+    margin: 0;
+    float: right;
+    display: grid;
+    list-style: none;
+    
+}
+
+li.nav-link {
+    display: inline-block;
+    margin-left: 30px;
+    font-size: 17px;
+    font-weight: 300;
+}
+.content {
+    display: flex;
+    width: 100%;
+}
+
+
+.main h2 {
+    font-size: 35px;
+    
+}
+
+.main p{
+    font-size: 16px;
+    line-height: 23px;
+    
+    
+}
+
+.image-wrapper{
+    display: flex;
+    margin-top: 5vh;
+    position: center;
+    
+}
+
+.image-wrapper img {
+    max-width: 200px;
+}
+
+@media screen and (max-width: 1075px) {.content {
+
+
+
+  flex-direction:column
+   
+   }
+ }
+ @media screen and (max-width :720px) {.logo {
+     font-size: 22px;
+     
+ }
+ li.nav-link {
+     font-size: 13px;
+ }
+ .main h2 {
+     font-size: 20px;
+ }
+ 
+ main p{
+     font-size: 15px;
+ }
+ 
+ .image-wrapper img{
+     max-width:700px;
+ }
+ }
+ /* From Uiverse.io by Priyanshu02020 */ 
+#heart {
+  display: none;
+}
+
+.like-button {
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  height: 48px;
+  width: 136px;
+  border-radius: 16px;
+  border: none;
+  background-color: #1d1d1d;
+  overflow: hidden;
+  box-shadow:
+    inset -2px -2px 5px rgba(255, 255, 255, 0.2),
+    inset 2px 2px 5px rgba(0, 0, 0, 0.1),
+    4px 4px 10px rgba(0, 0, 0, 0.4),
+    -2px -2px 8px rgba(255, 255, 255, 0.1);
+}
+
+.like {
+  width: 70%;
+  height: 100%;
+  display: flex;
+  cursor: pointer;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.like-icon {
+  fill: #505050;
+  height: 28px;
+  width: 28px;
+}
+
+.like-text {
+  color: #fcfcfc;
+  font-size: 16px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.like-count {
+  position: absolute;
+  right: 0;
+  width: 30%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #717070;
+  font-size: 16px;
+  border-left: 2px solid #4e4e4e;
+  transition: all 0.5s ease-out;
+}
+
+.like-count.two {
+  transform: translateY(40px);
+}
+
+.on:checked ~ .like .like-icon {
+  fill: #fc4e4e;
+  animation: enlarge 0.2s ease-out 1;
+  transition: all 0.2s ease-out;
+}
+
+.on:checked ~ .like-count.two {
+  transform: translateX(0);
+  color: #fcfcfc;
+}
+
+.on:checked ~ .like-count.one {
+  transform: translateY(-40px);
+}
+
+@keyframes enlarge {
+  0% {
+    transform: scale(0.5);
+  }
+  100% {
+    transform: scale(1.2);
+  }
+}
+
+.grid {
+    position: absolute ;
+    top: 43%;
+    left: 40%;
+    
+}
+.footer {
+    position: absolute;
+    top: 45%;
+    left: 62%;
+    color: grey;
+}
+.dpool {
+    position: absolute;
+    top:70%;
+    left:23%;
+    
+    .dpool img {
+    max-width: 100px;
+}
+    
+     .dpool img{
+     max-width:50px;
+ }
+    
+}
+.vid {
+    position: absolute;
+    top: 50%;
+    left: 25%;
+}
